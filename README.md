@@ -21,7 +21,9 @@ m − n checked by `decide +kernel`.
 Building. All files except `K3N4_fcmain.lean` import `TaskSupport` from the conjectures.io task
 bundle and were checked with Lean v4.35.0-rc2 against formal-conjectures at upstream 7d1a8c99.
 
-Claude was used in the Lean code generation and was verified with Lean 4 kernel. 
+These proofs were generated with Claude (Anthropic) and are checked by the Lean kernel.
+License: Apache-2.0.
+
 
 
 
