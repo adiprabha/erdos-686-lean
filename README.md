@@ -1,5 +1,5 @@
 # Erdős problem 686: Lean proofs of fixed-k cases for N = 4 and N = 25
-
+Authors: Adithya Prabha and Yash Pattekar
 The problem asks whether N can be written as (m+1)…(m+k) / ((n+1)…(n+k)) with k ≥ 2 and m ≥ n + k.
 **The full problem remains open.** These files prove, in Lean 4 with Mathlib, that no such
 representation exists for the block lengths below. No `sorry`, no `native_decide`; axioms used are
@@ -19,6 +19,8 @@ m − n checked by `decide +kernel`.
 
 Building. All files except `K3N4_fcmain.lean` import `TaskSupport` from the conjectures.io task
 bundle and were checked with Lean v4.35.0-rc2 against formal-conjectures at upstream 7d1a8c99.
+
+
 
 
 
