@@ -1,8 +1,8 @@
 #!/bin/bash
-# Builds lean/standalone/K3N4_fcmain.lean against google-deepmind/formal-conjectures (no TaskSupport),
+# Builds K3N4_fcmain.lean (next to this script) against google-deepmind/formal-conjectures (no TaskSupport),
 # then prints the axioms of the final theorems.
-# Usage: lean/standalone/check-fcmain.sh [path to a formal-conjectures checkout]
-#   Without an argument, clones formal-conjectures into lean/standalone/fc-main (git-ignored) at the commit
+# Usage: ./check-fcmain.sh [path to a formal-conjectures checkout]
+#   Without an argument, clones formal-conjectures into ./fc-main (git-ignored) at the commit
 #   below. Needs elan, git, internet access (GitHub and the Mathlib cache), about 7 GB of disk.
 set -eu
 FC_COMMIT=3c015386985e74819d9e30929dda3ed181f2d08e   # main on 2026-12-05; toolchain leanprover/lean4:v4.33.1
